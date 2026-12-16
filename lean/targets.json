@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-060503-69E0-RamseyTransitiveTriangleBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "87272d345e7c7d39725e294a3ef0a936d298cb30a165e774a3d7d0cde6206d01",
+      "source": {
+        "revision": "f9f23ef8556dd712a3f69b64f4f3365e8e538983",
+        "path": "README.md",
+        "sha256": "e0c7e84dffd0aecf4bd82b6f37f22ed702bb6cc407915cf02e4087b515f37f70",
+        "authors": [
+          "Jiangdong Ai",
+          "Yongtang Shi",
+          "Raphael Yuster"
+        ],
+        "locator": "Section 6, final paragraph, transitive triangle",
+        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "If $H$ is a subdivision of a transitive triangle with arbitrary positive arc multiplicities and at least one new internal vertex per arc, every tournament of order $4|V(H)|$ contains a copy of $H$.",
+          "title": "An oriented Ramsey bound for subdivisions of transitive triangles",
+          "value": "This restricted family attains the proposed factor without needing a positive slack."
+        },
+        "zh": {
+          "statement": "若 $H$ 是传递三角形的细分图，每种弧的重数可为任意正整数且每条弧至少有一个新的内部顶点，则每个阶数为 $4|V(H)|$ 的锦标赛都包含 $H$ 的副本。",
+          "title": "传递三角形细分图的有向 Ramsey 上界",
+          "value": "这个受限类别在无需正松弛量的情况下达到所提出的系数。"
+        }
+      }
+    }
+  }
 }
