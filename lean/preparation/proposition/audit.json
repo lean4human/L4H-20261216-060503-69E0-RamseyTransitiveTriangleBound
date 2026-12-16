@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "每类只取一弧和一个内点时总点数为六。",
+      "clause": "full-claim",
+      "conclusion": "所有替代路径同时嵌入恰为四倍总点数的锦标赛。",
+      "definitions": "升序给传递方向，每个严格有序对有原弧保证底图恰为传递三角形。",
+      "dependencies": "路径顶点索引的单射统一排除内部相交。",
+      "hypotheses": "各弧至少一内点，重复端点不合并弧。",
+      "nonvacuity": "取三条升序弧、内点数一二三即为合法混合长度。",
+      "quantifiers": "任取弧数、内点数和三点上的端点数据，再任取目标阶数上的锦标赛。",
+      "scope_and_credit": "Ai、Shi、Yuster 在末段陈述，未附推导，未标完整证明。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a27b25159f9ffb627770aedfdd6661007f5cf09f438a5097e9a2f652ebd10a94",
+  "repository": "lean4human/L4H-20261216-060503-69E0-RamseyTransitiveTriangleBound",
+  "reviewer_operation": "site-review-M5rZtUa_hBDElWI_sc57bqNa8osyILanZbmtGj4S8QE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第 11 页第六节末段第一族。三个严格升序顶点间每对至少一弧，因此三种弧都出现。 三角形保留两叶间的弧，与星形情形不同，且一般上界系数较大。",
+  "source_digest": "e0c7e84dffd0aecf4bd82b6f37f22ed702bb6cc407915cf02e4087b515f37f70",
+  "target_id": "proposition"
+}
